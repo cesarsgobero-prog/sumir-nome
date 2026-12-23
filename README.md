@@ -4,7 +4,7 @@ Skill do Claude Code para remover ou ocultar o próprio nome da internet no Bras
 
 Cobre agregadores de CNPJ e de sócios (CNPJ Biz, Casa dos Dados, Guia do CNPJ, ConsultaSócio, EFIRMA, Infoville, Econodata), sites de processos (Jusbrasil) e PDFs antigos, com o canal de cada site, as armadilhas encontradas e os prazos de acompanhamento.
 
-Testado em 13/11/2026. Os formulários dos sites mudam: confira antes de usar.
+Testado de 13/11 a 23/12/2026. Os formulários dos sites mudam: confira antes de usar.
 
 ## Guia por site
 
